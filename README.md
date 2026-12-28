@@ -9,19 +9,29 @@ Four Solaris VII arenas, made for and tested on UCU 3.2.2-3B. They will not load
 | Download | What it is |
 | --- | --- |
 | [FactoryGrand-1.0.0.zip](https://github.com/BT-Modkit/Maps/releases/download/factory-grand-1.0.0/FactoryGrand-1.0.0.zip) (107 MB) | Marik: The Factory, Grand. A wrecked indoor plant with falling cranes, weak floors, jamming elevators, old ammunition, exploding tanks and magnetic zones. |
-| [ColiseumLive-1.0.0.zip](https://github.com/BT-Modkit/Maps/releases/download/coliseum-moving-walls-1.0.0/ColiseumLive-1.0.0.zip) (214 MB) | Steiner: Steiner Coliseum, Moving Walls. Roman stands and a crowd, with moving walls, hidden mines, artillery, floods and lightning. |
+| [ColiseumGrand-1.0.0.zip](https://github.com/BT-Modkit/Maps/releases/download/coliseum-grand-1.0.0/ColiseumGrand-1.0.0.zip) (230 MB) | Steiner: Steiner Coliseum, Grand. A longer Coliseum with Roman stands, a crowd and a city skyline, with moving walls, hidden mines, artillery, floods and lightning. Includes the career contracts (ArenaMatches). |
 | [IshiyamaGrand-1.0.0.zip](https://github.com/BT-Modkit/Maps/releases/download/ishiyama-grand-1.0.0/IshiyamaGrand-1.0.0.zip) (324 MB) | Kurita: Ishiyama, Grand. Four tunnel maps, one picked at random per match, with no sensors out of sight and traps run by the level bosses. |
 | [BorealReachGrand-1.0.0.zip](https://github.com/BT-Modkit/Maps/releases/download/boreal-reach-grand-1.0.0/BorealReachGrand-1.0.0.zip) (408 MB) | Davion: Boreal Reach, Grand. Tundra, forest, desert and swamp versions, one picked at random per match, with bridges that give way, projectors and weather. |
+| [ArenaMatches-0.1.0.zip](https://github.com/BT-Modkit/Maps/releases/download/coliseum-grand-1.0.0/ArenaMatches-0.1.0.zip) (60 KB) | Career contracts only, no maps. For Ishiyama or Boreal Reach without the Coliseum. |
 
-To install, unzip into the game's `Mods` folder and say yes to merging folders. Each zip holds everything its arena needs, its hazards mod included. If you already have `MapKitLoader`, keep the newer one. Mines and old ammunition need UCU's UCP-Munitions mod. Multiplayer and campaign fights are not tested.
+To install, unzip into the game's `Mods` folder and say yes to merging folders. Each arena's zip holds everything the arena needs, its hazards mod included. If you already have `MapKitLoader`, keep the newer one. Mines and old ammunition need UCU's UCP-Munitions mod.
+
+ArenaMatches puts two contracts per arena on offer on every gameworld: a team match (your lance against a rival lance) and a battle royale (one of your 'Mechs against five rivals, who arrive one after another). It covers the Coliseum, Ishiyama, Boreal Reach and The Jungle, Grand (a UCU map that isn't in this repo), and leaves out any arena you don't have. The Factory has no contracts here yet. Finish or drop open arena contracts and save before removing it.
+
+The Coliseum here replaces the shorter [Steiner Coliseum, Moving Walls](https://github.com/BT-Modkit/Maps/releases/tag/coliseum-moving-walls-1.0.0). Don't install the old zip on top of the new one, because it would put back an older ArenaHazards.
+
+Not tested: how hard the contracts are, multiplayer (co-op), and the contracts beside a full list of other mods.
 
 ## For BattleTech Extended Tactics (BEX:T)
 
 | File | What it is |
 | --- | --- |
 | [JungleDuels-1.0.0.zip](JungleDuels-1.0.0.zip) | The Jungle: Arena Duels, for BattleTech Extended Tactics (BEX:T). Solo, duo, lance and battle royale contracts in a Solaris-style jungle arena, on offer on every gameworld. Needs Mission Control (part of BEX:T) and the Flashpoint DLC. |
+| [SolarisArenas-BEXT-0.1.0.zip](https://github.com/BT-Modkit/Maps/releases/download/solaris-arenas-bext-0.1.0/SolarisArenas-BEXT-0.1.0.zip) (273 MB) | Steiner Coliseum, Ishiyama (four maps) and Boreal Reach (four settings), with their hazards, and a team match and a battle royale for each on every gameworld. Needs Mission Control and Custom Ammo Categories (both part of BEX:T). |
 
-To install, unzip and put the `JungleDuels` folder in the game's `Mods` folder. The zip holds its own readme and credits.
+To install, unzip and put the folders in the game's `Mods` folder. The five SolarisArenas folders belong together. Each zip holds its own readme and credits.
+
+SolarisArenas has been tested only with BEX:T on UCU's newer Unity 7 engine. Not tested: the original game's engine, how hard the contracts are, multiplayer (co-op), and these arenas together with the Factory arena's BEX:T mod.
 
 ## Credits and licence
 
@@ -29,10 +39,12 @@ To install, unzip and put the `JungleDuels` folder in the game's `Mods` folder. 
 
 The Jungle's layout started from the MegaMek team's board of the Solaris VII Jungle arena ([mm-data](https://github.com/MegaMek/mm-data), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). The map is an adaptation shared under the same licence, not for commercial use. The contract layouts are based on Mission Control's duels by CWolf and its battle royale by KOS.
 
-### The UCU arenas
+### The other Solaris VII arenas
 
 The Coliseum's fighting floor is adapted from the MegaMek team's board of the Solaris VII Coliseum ([mm-data](https://github.com/MegaMek/mm-data), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). The adapted layout is shared under the same licence, not for commercial use. Boreal Reach follows the arena map in FASA's Solaris VII box set. The Factory and Ishiyama layouts are original. The Coliseum's crowd pictures are AI-generated.
 
-Each zip includes `MapKitLoader` by the UCU team (GPL-3.0, [source](https://github.com/BATTLETECH-Unofficial-Community-Update/Map-Editor)). The map files carry some BATTLETECH game art, which belongs to Harebrained Schemes and Paradox Interactive.
+The arena contracts are based on Mission Control's Duo Duel by CWolf and its Battle Royale by KOS.
+
+Each UCU arena zip includes `MapKitLoader` by the UCU team (GPL-3.0, [source](https://github.com/BATTLETECH-Unofficial-Community-Update/Map-Editor)). The map files carry some BATTLETECH game art, which belongs to Harebrained Schemes and Paradox Interactive.
 
 MechWarrior, BattleMech, 'Mech and BattleTech are trademarks of their owners. This is an unofficial fan work.
