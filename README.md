@@ -8,16 +8,16 @@ Five Solaris VII arenas, made for and tested on UCU 3.2.2-3B. They will not load
 
 | Download | What it is |
 | --- | --- |
-| [FactoryGrand-1.0.0.zip](https://github.com/BT-Modkit/Maps/releases/download/factory-grand-1.0.0/FactoryGrand-1.0.0.zip) (107 MB) | Marik: The Factory, Grand. A wrecked indoor plant with falling cranes, weak floors, jamming elevators, old ammunition, exploding tanks and magnetic zones. |
+| [FactoryGrand-1.1.0.zip](https://github.com/BT-Modkit/Maps/releases/download/factory-grand-1.1.0/FactoryGrand-1.1.0.zip) (110 MB) | Marik: The Factory, Grand. A wrecked indoor plant with falling cranes, weak floors, jamming elevators, old ammunition, exploding tanks and magnetic zones. Includes the career contracts (FactoryRoyale). |
 | [ColiseumGrand-1.0.0.zip](https://github.com/BT-Modkit/Maps/releases/download/coliseum-grand-1.0.0/ColiseumGrand-1.0.0.zip) (230 MB) | Steiner: Steiner Coliseum, Grand. A longer Coliseum with Roman stands, a crowd and a city skyline, with moving walls, hidden mines, artillery, floods and lightning. Includes the career contracts (ArenaMatches). |
 | [IshiyamaGrand-1.1.0.zip](https://github.com/BT-Modkit/Maps/releases/download/ishiyama-grand-1.1.0/IshiyamaGrand-1.1.0.zip) (332 MB) | Kurita: Ishiyama, Grand. Four tunnel maps, one picked at random per match, with no sensors out of sight and traps run by the level bosses. Includes the career contracts. |
 | [BorealReachGrand-1.1.0.zip](https://github.com/BT-Modkit/Maps/releases/download/boreal-reach-grand-1.1.0/BorealReachGrand-1.1.0.zip) (421 MB) | Davion: Boreal Reach, Grand. Tundra, forest, desert and swamp versions, one picked at random per match, with bridges that give way, projectors and weather. Includes the career contracts. |
 | [JungleGrand-1.0.0.zip](https://github.com/BT-Modkit/Maps/releases/download/jungle-grand-1.0.0/JungleGrand-1.0.0.zip) (100 MB) | Liao: The Jungle, Grand. A jungle arena about 1.6 km across, without a hazards mod. Includes the career contracts. |
-| [ArenaMatches-0.1.0.zip](https://github.com/BT-Modkit/Maps/releases/download/coliseum-grand-1.0.0/ArenaMatches-0.1.0.zip) (60 KB) | The career contracts on their own, for anyone who already has the maps. |
+| [ArenaMatches-0.1.0.zip](https://github.com/BT-Modkit/Maps/releases/download/coliseum-grand-1.0.0/ArenaMatches-0.1.0.zip) (60 KB) | The career contracts for every arena but the Factory, on their own, for anyone who already has the maps. |
 
 To install, unzip into the game's `Mods` folder and say yes to merging folders. Each arena's zip holds everything the arena needs, its hazards mod included. If you already have `MapKitLoader`, keep the newer one. Mines and old ammunition need UCU's UCP-Munitions mod.
 
-ArenaMatches puts two contracts per arena on offer on every gameworld: a team match (your lance against a rival lance) and a battle royale (one of your 'Mechs against five rivals, who arrive one after another). It covers the Coliseum, Ishiyama, Boreal Reach and The Jungle, and leaves out any arena you don't have. The contracts need Mission Control and UCP-Starmap, which both come with UCU. The Factory has no contracts here yet. Finish or drop open arena contracts and save before removing it.
+Every arena has two career contracts on offer on every gameworld: a team match (your lance against a rival lance) and a battle royale (one of your 'Mechs against five rivals, who arrive one after another). FactoryRoyale holds the Factory's. ArenaMatches holds the other four arenas' and leaves out any arena you don't have. The contracts need Mission Control and UCP-Starmap, which both come with UCU. Finish or drop open arena contracts and save before removing either mod.
 
 The Coliseum here replaces the shorter [Steiner Coliseum, Moving Walls](https://github.com/BT-Modkit/Maps/releases/tag/coliseum-moving-walls-1.0.0). Don't install the old zip on top of the new one, because it would put back an older ArenaHazards.
 
