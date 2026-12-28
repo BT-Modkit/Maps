@@ -17,7 +17,7 @@ Five Solaris VII arenas, made for and tested on UCU 3.2.2-3B. They will not load
 
 To install, unzip into the game's `Mods` folder and say yes to merging folders. Each arena's zip holds everything the arena needs, its hazards mod included. If you already have `MapKitLoader`, keep the newer one. Mines and old ammunition need UCU's UCP-Munitions mod.
 
-ArenaMatches puts two contracts per arena on offer on every gameworld: a team match (your lance against a rival lance) and a battle royale (one of your 'Mechs against five rivals, who arrive one after another). It covers the Coliseum, Ishiyama, Boreal Reach and The Jungle, and leaves out any arena you don't have. The Factory has no contracts here yet. Finish or drop open arena contracts and save before removing it.
+ArenaMatches puts two contracts per arena on offer on every gameworld: a team match (your lance against a rival lance) and a battle royale (one of your 'Mechs against five rivals, who arrive one after another). It covers the Coliseum, Ishiyama, Boreal Reach and The Jungle, and leaves out any arena you don't have. The contracts need Mission Control and UCP-Starmap, which both come with UCU. The Factory has no contracts here yet. Finish or drop open arena contracts and save before removing it.
 
 The Coliseum here replaces the shorter [Steiner Coliseum, Moving Walls](https://github.com/BT-Modkit/Maps/releases/tag/coliseum-moving-walls-1.0.0). Don't install the old zip on top of the new one, because it would put back an older ArenaHazards.
 
