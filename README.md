@@ -4,19 +4,20 @@ Custom BATTLETECH maps, packed as mods.
 
 ## For BattleTech: Unofficial Community Update (UCU)
 
-Four Solaris VII arenas, made for and tested on UCU 3.2.2-3B. They will not load in the original 1.9.1 game. The zips are too big for the repo's file list, so they are on the [Releases](https://github.com/BT-Modkit/Maps/releases) page.
+Five Solaris VII arenas, made for and tested on UCU 3.2.2-3B. They will not load in the original 1.9.1 game. The zips are too big for the repo's file list, so they are on the [Releases](https://github.com/BT-Modkit/Maps/releases) page.
 
 | Download | What it is |
 | --- | --- |
 | [FactoryGrand-1.0.0.zip](https://github.com/BT-Modkit/Maps/releases/download/factory-grand-1.0.0/FactoryGrand-1.0.0.zip) (107 MB) | Marik: The Factory, Grand. A wrecked indoor plant with falling cranes, weak floors, jamming elevators, old ammunition, exploding tanks and magnetic zones. |
 | [ColiseumGrand-1.0.0.zip](https://github.com/BT-Modkit/Maps/releases/download/coliseum-grand-1.0.0/ColiseumGrand-1.0.0.zip) (230 MB) | Steiner: Steiner Coliseum, Grand. A longer Coliseum with Roman stands, a crowd and a city skyline, with moving walls, hidden mines, artillery, floods and lightning. Includes the career contracts (ArenaMatches). |
-| [IshiyamaGrand-1.0.0.zip](https://github.com/BT-Modkit/Maps/releases/download/ishiyama-grand-1.0.0/IshiyamaGrand-1.0.0.zip) (324 MB) | Kurita: Ishiyama, Grand. Four tunnel maps, one picked at random per match, with no sensors out of sight and traps run by the level bosses. |
-| [BorealReachGrand-1.0.0.zip](https://github.com/BT-Modkit/Maps/releases/download/boreal-reach-grand-1.0.0/BorealReachGrand-1.0.0.zip) (408 MB) | Davion: Boreal Reach, Grand. Tundra, forest, desert and swamp versions, one picked at random per match, with bridges that give way, projectors and weather. |
-| [ArenaMatches-0.1.0.zip](https://github.com/BT-Modkit/Maps/releases/download/coliseum-grand-1.0.0/ArenaMatches-0.1.0.zip) (60 KB) | Career contracts only, no maps. For Ishiyama or Boreal Reach without the Coliseum. |
+| [IshiyamaGrand-1.1.0.zip](https://github.com/BT-Modkit/Maps/releases/download/ishiyama-grand-1.1.0/IshiyamaGrand-1.1.0.zip) (332 MB) | Kurita: Ishiyama, Grand. Four tunnel maps, one picked at random per match, with no sensors out of sight and traps run by the level bosses. Includes the career contracts. |
+| [BorealReachGrand-1.1.0.zip](https://github.com/BT-Modkit/Maps/releases/download/boreal-reach-grand-1.1.0/BorealReachGrand-1.1.0.zip) (421 MB) | Davion: Boreal Reach, Grand. Tundra, forest, desert and swamp versions, one picked at random per match, with bridges that give way, projectors and weather. Includes the career contracts. |
+| [JungleGrand-1.0.0.zip](https://github.com/BT-Modkit/Maps/releases/download/jungle-grand-1.0.0/JungleGrand-1.0.0.zip) (100 MB) | Liao: The Jungle, Grand. A jungle arena about 1.6 km across, without a hazards mod. Includes the career contracts. |
+| [ArenaMatches-0.1.0.zip](https://github.com/BT-Modkit/Maps/releases/download/coliseum-grand-1.0.0/ArenaMatches-0.1.0.zip) (60 KB) | The career contracts on their own, for anyone who already has the maps. |
 
 To install, unzip into the game's `Mods` folder and say yes to merging folders. Each arena's zip holds everything the arena needs, its hazards mod included. If you already have `MapKitLoader`, keep the newer one. Mines and old ammunition need UCU's UCP-Munitions mod.
 
-ArenaMatches puts two contracts per arena on offer on every gameworld: a team match (your lance against a rival lance) and a battle royale (one of your 'Mechs against five rivals, who arrive one after another). It covers the Coliseum, Ishiyama, Boreal Reach and The Jungle, Grand (a UCU map that isn't in this repo), and leaves out any arena you don't have. The Factory has no contracts here yet. Finish or drop open arena contracts and save before removing it.
+ArenaMatches puts two contracts per arena on offer on every gameworld: a team match (your lance against a rival lance) and a battle royale (one of your 'Mechs against five rivals, who arrive one after another). It covers the Coliseum, Ishiyama, Boreal Reach and The Jungle, and leaves out any arena you don't have. The Factory has no contracts here yet. Finish or drop open arena contracts and save before removing it.
 
 The Coliseum here replaces the shorter [Steiner Coliseum, Moving Walls](https://github.com/BT-Modkit/Maps/releases/tag/coliseum-moving-walls-1.0.0). Don't install the old zip on top of the new one, because it would put back an older ArenaHazards.
 
@@ -43,7 +44,7 @@ The Jungle's layout started from the MegaMek team's board of the Solaris VII Jun
 
 The Coliseum's fighting floor is adapted from the MegaMek team's board of the Solaris VII Coliseum ([mm-data](https://github.com/MegaMek/mm-data), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). The adapted layout is shared under the same licence, not for commercial use. Boreal Reach follows the arena map in FASA's Solaris VII box set. The Factory and Ishiyama layouts are original. The Coliseum's crowd pictures are AI-generated.
 
-The arena contracts are based on Mission Control's Duo Duel by CWolf and its Battle Royale by KOS.
+The UCU Jungle has the same source and licence as The Jungle above. The arena contracts are based on Mission Control's Duo Duel by CWolf and its Battle Royale by KOS.
 
 Each UCU arena zip includes `MapKitLoader` by the UCU team (GPL-3.0, [source](https://github.com/BATTLETECH-Unofficial-Community-Update/Map-Editor)). The map files carry some BATTLETECH game art, which belongs to Harebrained Schemes and Paradox Interactive.
 
