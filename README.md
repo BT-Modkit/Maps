@@ -28,11 +28,12 @@ Not tested: how hard the contracts are, multiplayer (co-op), and the contracts b
 | File | What it is |
 | --- | --- |
 | [JungleDuels-1.0.0.zip](JungleDuels-1.0.0.zip) | The Jungle: Arena Duels, for BattleTech Extended Tactics (BEX:T). Solo, duo, lance and battle royale contracts in a Solaris-style jungle arena, on offer on every gameworld. Needs Mission Control (part of BEX:T) and the Flashpoint DLC. |
+| [FactoryArena-BEXT-0.2.0.zip](https://github.com/BT-Modkit/Maps/releases/download/factory-arena-bext-0.2.0/FactoryArena-BEXT-0.2.0.zip) (33 MB) | The Factory, with its hazards, a team match and a battle royale on every gameworld. Needs Mission Control and Custom Ammo Categories (both part of BEX:T). |
 | [SolarisArenas-BEXT-0.1.0.zip](https://github.com/BT-Modkit/Maps/releases/download/solaris-arenas-bext-0.1.0/SolarisArenas-BEXT-0.1.0.zip) (273 MB) | Steiner Coliseum, Ishiyama (four maps) and Boreal Reach (four settings), with their hazards, and a team match and a battle royale for each on every gameworld. Needs Mission Control and Custom Ammo Categories (both part of BEX:T). |
 
 To install, unzip and put the folders in the game's `Mods` folder. The five SolarisArenas folders belong together. Each zip holds its own readme and credits.
 
-SolarisArenas has been tested only with BEX:T on UCU's newer Unity 7 engine. Not tested: the original game's engine, how hard the contracts are, multiplayer (co-op), and these arenas together with the Factory arena's BEX:T mod.
+SolarisArenas and FactoryArena work side by side. Both have been tested only with BEX:T on UCU's newer Unity 7 engine. Not tested: the original game's engine, how hard the contracts are, and multiplayer (co-op).
 
 ## Credits and licence
 
